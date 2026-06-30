@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Print Summary - Mercedes-Benz V-Class</title>
+    <link rel="stylesheet" href="/assets/print.css" />
+    <script defer src="/assets/print.js"></script>
+  </head>
+  <body>
+    <main class="print-sheet">
+      <header>
+        <p>Buyer summary</p>
+        <h1 id="print-title">Loading vehicle...</h1>
+      </header>
+      <section>
+        <h2 id="print-story-title">Why this van works</h2>
+        <div id="print-story"></div>
+      </section>
+      <section class="print-facts" id="print-facts" aria-label="Vehicle facts"></section>
+      <section>
+        <h2>Documents</h2>
+        <ul id="print-documents"></ul>
+      </section>
+      <footer>
+        <span id="print-phone"></span>
+        <button type="button" onclick="window.print()">Print</button>
+      </footer>
+    </main>
+  </body>
+</html>

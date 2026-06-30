@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mercedes-Benz V-Class 220d 4MATIC</title>
+    <meta name="description" content="Source-backed Mercedes-Benz V-Class vehicle dossier." />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.1/css/flag-icons.min.css" />
+    <link rel="stylesheet" href="/assets/styles.css" />
+    <script defer src="/assets/app.js"></script>
+  </head>
+  <body>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__media" id="hero-media" aria-hidden="true"></div>
+        <div class="hero__veil"></div>
+        <div class="hero__languages" id="hero-languages" aria-label="Available languages"></div>
+        <div class="hero__content">
+          <div class="hero__copy">
+            <p class="hero__status">For sale</p>
+            <h2 class="hero__subtitle" id="hero-subtitle">Used van imported from Europe</h2>
+            <h1 id="hero-title">Loading vehicle...</h1>
+          </div>
+
+          <form class="contact" id="contact-form">
+            <div class="contact__header">
+              <h2>Contact seller</h2>
+              <p>Continue in WhatsApp.</p>
+            </div>
+            <label>
+              Your name
+              <input name="name" autocomplete="name" placeholder="Your name" />
+            </label>
+            <label>
+              Preferred time
+              <input name="time" placeholder="Today or tomorrow afternoon" />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="2" placeholder="I would like to see the van and documents."></textarea>
+            </label>
+            <div class="contact__actions">
+              <button class="button button--primary" type="submit">Continue in WhatsApp</button>
+              <a class="button" id="call-link" href="#">Call seller</a>
+              <button class="button" id="copy-phone" type="button">Copy phone</button>
+            </div>
+            <p class="contact__privacy">Message is prepared locally. You review and send it in WhatsApp.</p>
+          </form>
+        </div>
+      </section>
+
+      <section class="quick-specs" aria-labelledby="quick-specs-title">
+        <div class="quick-specs__inner">
+          <div>
+            <p class="section-kicker">Key vehicle facts</p>
+            <h2 id="quick-specs-title">Core specification</h2>
+          </div>
+          <dl class="spec-grid" id="vehicle-specs" aria-label="Key vehicle facts"></dl>
+        </div>
+      </section>
+
+      <section class="vehicle-story" aria-labelledby="vehicle-story-title">
+        <div class="vehicle-story__inner">
+          <div class="vehicle-story__heading">
+            <p class="section-kicker">Sales copy</p>
+            <h2 id="vehicle-story-title">Why this van works</h2>
+          </div>
+          <div class="vehicle-story__body" id="vehicle-story" aria-label="Vehicle sales copy"></div>
+        </div>
+      </section>
+
+      <section class="summary" aria-labelledby="summary-title">
+        <div>
+          <p class="section-kicker">Source of truth</p>
+          <h2 id="summary-title">Confirmed facts used by the page and future RAG</h2>
+        </div>
+        <div class="fact-grid" id="facts"></div>
+        <a class="print-link" href="/print">Open print view</a>
+      </section>
+    </main>
+  </body>
+</html>

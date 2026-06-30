@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "2026-06-30.v1",
+  "vehicle": {
+    "vinMasked": "W1V...7712",
+    "brandName": "Mercedes-Benz",
+    "modelName": "V-Class",
+    "modelVariant": "V220d 4MATIC",
+    "productionDate": "2021-09-03",
+    "firstRegistrationDate": "2021-09-23",
+    "colorName": "Selenite Grey Metallic",
+    "colorCode": "7992",
+    "engine": "2.0-litre OM654 diesel, 1950 cm3, 120 kW / 163 hp",
+    "transmission": "9G-TRONIC automatic",
+    "drivetrain": "4MATIC"
+  },
+  "hero": {
+    "h1": "Mercedes-Benz V-Class 220d 4MATIC, 2021-09",
+    "subtitle": "Used van imported from Europe",
+    "image": "/media/IMG_5040.jpeg",
+    "chips": [
+      {
+        "label": "Variant",
+        "value": "V220d 4MATIC"
+      },
+      {
+        "label": "Color",
+        "value": "Selenite Grey Metallic (7992)"
+      },
+      {
+        "label": "Drivetrain",
+        "value": "4MATIC"
+      },
+      {
+        "label": "Transmission",
+        "value": "9G-TRONIC automatic"
+      }
+    ]
+  },
+  "salesCopy": {
+    "title": "Why this van works",
+    "blocks": [
+      "More than a premium van, this {{brandName}} {{modelVariant}} is a business-ready transport asset built to earn in every season and market.",
+      "Ideal for tour operators, professional guides, hotels and growing fleets, it is suited to airport transfers, Gudauri and other ski-resort routes, private tours, corporate delegations, executive meetings, event transport and VIP chauffeur service.",
+      "Permanent all-wheel drive provides confidence on wet, snowy and mountain roads when fitted with proper seasonal tyres, while the {{transmission}}, spacious cabin, individual passenger seats, rear climate control and generous luggage capacity keep every journey comfortable and professional.",
+      "Its {{colorName}} finish is a commercial advantage: distinctive enough to stand out among ordinary black or white vans, yet refined enough for high-class clients.",
+      "For an owner focused on growth and premium bookings, this {{modelName}} combines visibility, versatility and real earning potential."
+    ],
+    "renderedBlocks": [
+      "More than a premium van, this Mercedes-Benz V220d 4MATIC is a business-ready transport asset built to earn in every season and market.",
+      "Ideal for tour operators, professional guides, hotels and growing fleets, it is suited to airport transfers, Gudauri and other ski-resort routes, private tours, corporate delegations, executive meetings, event transport and VIP chauffeur service.",
+      "Permanent all-wheel drive provides confidence on wet, snowy and mountain roads when fitted with proper seasonal tyres, while the 9G-TRONIC automatic, spacious cabin, individual passenger seats, rear climate control and generous luggage capacity keep every journey comfortable and professional.",
+      "Its Selenite Grey Metallic finish is a commercial advantage: distinctive enough to stand out among ordinary black or white vans, yet refined enough for high-class clients.",
+      "For an owner focused on growth and premium bookings, this V-Class combines visibility, versatility and real earning potential."
+    ]
+  },
+  "contact": {
+    "whatsappPhoneE164": "358451777511",
+    "callPhoneE164": "995598553546",
+    "copyPhoneE164": "995598553546",
+    "phoneDisplay": "+995 598 553 546",
+    "callPhoneDisplay": "+995 598 553 546",
+    "copyPhoneDisplay": "+995 598 553 546",
+    "whatsappMessage": "Hello, I am interested in the Mercedes-Benz V-Class V220d 4MATIC. VIN reference: W1V...7712."
+  },
+  "documents": [
+    {
+      "id": "cebia-car-history",
+      "title": "Cebia Car History Report",
+      "type": "vehicle-history",
+      "language": "en",
+      "pages": 8,
+      "notes": "Primary report used for confirmed factory and history facts."
+    }
+  ],
+  "facts": [
+    {
+      "key": "wheelbase",
+      "label": "Wheelbase",
+      "value": "3200 mm",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "sourceId": "cebia-car-history",
+          "label": "Cebia Car History Report",
+          "kind": "cebia_report",
+          "priority": 40,
+          "page": null
+        }
+      ]
+    },
+    {
+      "key": "max_permitted_weight",
+      "label": "Max permitted weight",
+      "value": "3100 kg",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "sourceId": "cebia-car-history",
+          "label": "Cebia Car History Report",
+          "kind": "cebia_report",
+          "priority": 40,
+          "page": null
+        }
+      ]
+    },
+    {
+      "key": "steering_side",
+      "label": "Steering",
+      "value": "Left-hand drive",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "sourceId": "cebia-car-history",
+          "label": "Cebia Car History Report",
+          "kind": "cebia_report",
+          "priority": 40,
+          "page": null
+        }
+      ]
+    },
+    {
+      "key": "interior",
+      "label": "Interior",
+      "value": "Black Santos fabric",
+      "confidence": "confirmed",
+      "evidence": [
+        {
+          "sourceId": "cebia-car-history",
+          "label": "Cebia Car History Report",
+          "kind": "cebia_report",
+          "priority": 40,
+          "page": null
+        }
+      ]
+    }
+  ],
+  "sourcePolicy": {
+    "master": "Python domain schema",
+    "publicRule": "Only confirmed or observed facts are displayed publicly.",
+    "ragRule": "PDF chunks and facts remain evidence with citations, not uncontrolled UI copy."
+  }
+}
